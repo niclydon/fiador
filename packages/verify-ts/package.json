@@ -1,7 +1,7 @@
 {
   "author": "Nic Lydon",
   "dependencies": {
-    "viem": "^2.38.0"
+    "viem": "^2.58.12"
   },
   "description": "Verify that a unique human stands behind an agent wallet: AgentBook registration lookups and signed operator attestations, with a hash-only public result shape.",
   "devDependencies": {

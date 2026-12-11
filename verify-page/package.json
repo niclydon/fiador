@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@fiador/verify": "*",
-    "viem": "^2.38.0"
+    "viem": "^2.58.12"
   },
   "devDependencies": {
     "@types/jsdom": "^21.1.7",
