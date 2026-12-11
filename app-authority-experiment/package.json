@@ -4,5 +4,5 @@
   "type": "module",
   "engines": { "node": ">=22.13.0" },
   "scripts": { "test": "node --test" },
-  "dependencies": { "viem": "^2.38.0" }
+  "dependencies": { "viem": "^2.58.12" }
 }
